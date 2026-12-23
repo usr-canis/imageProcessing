@@ -4,7 +4,7 @@ For anyone with a photo full of stray black and white dots (salt-and-pepper nois
 
 ## Install
 
-Needs Python 3.9 or later.
+Needs Python 3. Tested with Python 3.13.
 
 ```
 pip install -r requirements.txt
